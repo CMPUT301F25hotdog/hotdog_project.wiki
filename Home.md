@@ -1,6 +1,7 @@
 Welcome to the hotdog_project wiki!
 
 
+<img width="10974" height="13053" alt="Project UI (Copy)" src="https://github.com/user-attachments/assets/c4e8b051-dbca-4d2c-bac0-fb954c9f9a26" />
 
 
 
