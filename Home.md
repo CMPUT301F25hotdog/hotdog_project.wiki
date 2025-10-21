@@ -2,4 +2,5 @@ Welcome to the hotdog_project wiki!
 
 
 
-<img width="887" height="1045" alt="UI_Mockup drawio (2)" src="https://github.com/user-attachments/assets/12f5d8dd-ae5e-44e7-ad01-ae1097e45849" />
+
+![UI_Mockup drawio](https://github.com/user-attachments/assets/b9df3d7c-a7fa-4f85-b89d-7393933b3051)
